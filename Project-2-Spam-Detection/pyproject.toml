@@ -18,7 +18,7 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/ssargsyann/Project-2-Spam-Detection"
+Repository = "https://github.com/ssargsyann/SyntecXHub-Internship-Projects/tree/main/Project-2-Spam-Detection"
 
 [build-system]
 requires = ["setuptools>=68.0"]
