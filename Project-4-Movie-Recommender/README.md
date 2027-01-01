@@ -19,7 +19,6 @@ Open the deployed app: [Movie Match](https://movie-match-ssargsyann-2026.streaml
 
 ```text
 Project-4-Movie-Recommender/
-├── .github/workflows/ci.yml       # GitHub Actions test workflow
 ├── .streamlit/
 │   ├── config.toml                # Streamlit theme and server settings
 │   └── secrets.toml.example       # Safe template for a local API key
@@ -57,6 +56,8 @@ TMDB_API_KEY = "your-tmdb-v3-api-key"
 Do not use the TMDb **API Read Access Token** for this project. Do not commit `secrets.toml` or share its value. The file is ignored by `.gitignore`.
 
 ## Run tests
+
+[GitHub Actions](https://github.com/ssargsyann/SyntecXHub-Internship-Projects/actions/workflows/ci.yml) runs the same tests on pushes and pull requests. The [workflow](../.github/workflows/ci.yml) lives at the repository root and runs commands in this project directory.
 
 ```powershell
 .\.venv\Scripts\python.exe -m pytest -q
